@@ -1,0 +1,302 @@
+[
+  {
+    "question": "How do bursaries contribute to equal access in aviation?",
+    "contexts": ["They provide financial aid for aspiring pilots and engineers, ensuring opportunities regardless of economic background."],
+    "ground_truth": "They provide financial aid for aspiring pilots and engineers, ensuring opportunities regardless of economic background.",
+    "answer": ""
+  },
+  {
+    "question": "What funding sources support aviation bursaries?",
+    "contexts": ["Funds are often raised from private companies, donors, and former members who believe in advancing gender equity in aviation."],
+    "ground_truth": "Funds are often raised from private companies, donors, and former members who believe in advancing gender equity in aviation.",
+    "answer": ""
+  },
+  {
+    "question": "Why are bursaries important for women in aviation?",
+    "contexts": ["They remove financial barriers, encouraging more women to pursue aviation careers traditionally dominated by men."],
+    "ground_truth": "They remove financial barriers, encouraging more women to pursue aviation careers traditionally dominated by men.",
+    "answer": ""
+  },
+  {
+    "question": "How are bursary recipients selected?",
+    "contexts": ["Applicants are assessed on merit, community involvement, and alignment with aviation or aerospace career goals."],
+    "ground_truth": "Applicants are assessed on merit, community involvement, and alignment with aviation or aerospace career goals.",
+    "answer": ""
+  },
+  {
+    "question": "What mental health initiatives are tied to bursary programs?",
+    "contexts": ["Some bursaries honor past members by funding mental health awareness and support programs for aviation students."],
+    "ground_truth": "Some bursaries honor past members by funding mental health awareness and support programs for aviation students.",
+    "answer": ""
+  },
+  {
+    "question": "How do bursaries honor past members of aviation organizations?",
+    "contexts": ["Families and colleagues often create memorial bursaries to support future female aviators and commemorate their contributions."],
+    "ground_truth": "Families and colleagues often create memorial bursaries to support future female aviators and commemorate their contributions.",
+    "answer": ""
+  },
+  {
+    "question": "What long-term benefits arise from bursary initiatives?",
+    "contexts": ["They build a sustainable talent pipeline by supporting education and training for the next generation of aviation professionals."],
+    "ground_truth": "They build a sustainable talent pipeline by supporting education and training for the next generation of aviation professionals.",
+    "answer": ""
+  },
+  {
+    "question": "Who are typical sponsors of aviation bursaries?",
+    "contexts": ["Sponsors include airports, aviation councils, and private companies invested in workforce diversity and community development."],
+    "ground_truth": "Sponsors include airports, aviation councils, and private companies invested in workforce diversity and community development.",
+    "answer": ""
+  },
+  {
+    "question": "How have bursaries evolved over time in aviation programs?",
+    "contexts": ["They’ve expanded from small scholarships to structured funding networks that link directly with training and job placement programs."],
+    "ground_truth": "They’ve expanded from small scholarships to structured funding networks that link directly with training and job placement programs.",
+    "answer": ""
+  },
+  {
+    "question": "What outcomes show bursary success in aviation?",
+    "contexts": ["Increased female enrollment, career advancement, and sustained mentorship engagement highlight bursary impact."],
+    "ground_truth": "Increased female enrollment, career advancement, and sustained mentorship engagement highlight bursary impact.",
+    "answer": ""
+  },
+  {
+    "question": "What is the purpose of aviation readiness training?",
+    "contexts": ["It prepares learners with foundational knowledge and certifications to enter technical and operational airport roles."],
+    "ground_truth": "It prepares learners with foundational knowledge and certifications to enter technical and operational airport roles.",
+    "answer": ""
+  },
+  {
+    "question": "How do Airport 101 courses benefit students?",
+    "contexts": ["They offer insight into airport functions, helping participants understand potential career paths early on."],
+    "ground_truth": "They offer insight into airport functions, helping participants understand potential career paths early on.",
+    "answer": ""
+  },
+  {
+    "question": "What partnerships support aviation training programs?",
+    "contexts": ["Collaborations with local airports and job centers ensure hands-on experience and employment pathways for graduates."],
+    "ground_truth": "Collaborations with local airports and job centers ensure hands-on experience and employment pathways for graduates.",
+    "answer": ""
+  },
+  {
+    "question": "Why are short-term aviation courses valuable?",
+    "contexts": ["They lower entry barriers for newcomers, offering practical exposure without long academic commitments."],
+    "ground_truth": "They lower entry barriers for newcomers, offering practical exposure without long academic commitments.",
+    "answer": ""
+  },
+  {
+    "question": "What skill sets are developed in aviation training programs?",
+    "contexts": ["Participants gain communication, technical, and safety-management skills vital for modern aviation operations."],
+    "ground_truth": "Participants gain communication, technical, and safety-management skills vital for modern aviation operations.",
+    "answer": ""
+  },
+  {
+    "question": "How are trainees connected to real airport environments?",
+    "contexts": ["Programs include site visits, simulations, and internships with airport authorities to enhance real-world readiness."],
+    "ground_truth": "Programs include site visits, simulations, and internships with airport authorities to enhance real-world readiness.",
+    "answer": ""
+  },
+  {
+    "question": "What outcomes define successful aviation training?",
+    "contexts": ["Graduate employment rates, certifications earned, and industry feedback measure success."],
+    "ground_truth": "Graduate employment rates, certifications earned, and industry feedback measure success.",
+    "answer": ""
+  },
+  {
+    "question": "Who benefits most from introductory aviation courses?",
+    "contexts": ["High school graduates and career changers seeking entry-level roles in aviation benefit the most."],
+    "ground_truth": "High school graduates and career changers seeking entry-level roles in aviation benefit the most.",
+    "answer": ""
+  },
+  {
+    "question": "What future improvements are planned for aviation training?",
+    "contexts": ["Upcoming programs aim to include digital aviation systems and sustainability practices."],
+    "ground_truth": "Upcoming programs aim to include digital aviation systems and sustainability practices.",
+    "answer": ""
+  },
+  {
+    "question": "How does training address skill shortages in aviation?",
+    "contexts": ["By aligning curriculum with industry demand, training programs help bridge critical workforce gaps."],
+    "ground_truth": "By aligning curriculum with industry demand, training programs help bridge critical workforce gaps.",
+    "answer": ""
+  },
+  {
+    "question": "Why is gender diversity a focus in aviation initiatives?",
+    "contexts": ["Increasing representation empowers women, balances the workforce, and fosters innovation through diverse perspectives."],
+    "ground_truth": "Increasing representation empowers women, balances the workforce, and fosters innovation through diverse perspectives.",
+    "answer": ""
+  },
+  {
+    "question": "What barriers do women face in aviation careers?",
+    "contexts": ["Challenges include gender bias, lack of mentorship, and limited visibility of female role models."],
+    "ground_truth": "Challenges include gender bias, lack of mentorship, and limited visibility of female role models.",
+    "answer": ""
+  },
+  {
+    "question": "How are women encouraged to pursue aviation?",
+    "contexts": ["Through scholarships, mentorship, and outreach programs that highlight successful female professionals."],
+    "ground_truth": "Through scholarships, mentorship, and outreach programs that highlight successful female professionals.",
+    "answer": ""
+  },
+  {
+    "question": "What role do documentaries play in promoting women in aviation?",
+    "contexts": ["They showcase real stories that inspire young women to see aviation as an achievable career path."],
+    "ground_truth": "They showcase real stories that inspire young women to see aviation as an achievable career path.",
+    "answer": ""
+  },
+  {
+    "question": "What progress has been seen in women’s participation?",
+    "contexts": ["A growing number of female pilots, engineers, and air traffic controllers now serve in leadership roles."],
+    "ground_truth": "A growing number of female pilots, engineers, and air traffic controllers now serve in leadership roles.",
+    "answer": ""
+  },
+  {
+    "question": "How does mentorship support women in aviation?",
+    "contexts": ["Mentorship builds confidence, networks, and career progression for women entering the field."],
+    "ground_truth": "Mentorship builds confidence, networks, and career progression for women entering the field.",
+    "answer": ""
+  },
+  {
+    "question": "Why are role models important for aspiring female aviators?",
+    "contexts": ["Visible success stories show that gender should not limit career possibilities in aviation."],
+    "ground_truth": "Visible success stories show that gender should not limit career possibilities in aviation.",
+    "answer": ""
+  },
+  {
+    "question": "How do women’s groups collaborate internationally?",
+    "contexts": ["Global alliances share resources and advocacy strategies to advance equality across aviation sectors."],
+    "ground_truth": "Global alliances share resources and advocacy strategies to advance equality across aviation sectors.",
+    "answer": ""
+  },
+  {
+    "question": "What campaigns promote female representation in aerospace?",
+    "contexts": ["Initiatives like Elevate and Newton Room encourage women through storytelling, training, and mentorship."],
+    "ground_truth": "Initiatives like Elevate and Newton Room encourage women through storytelling, training, and mentorship.",
+    "answer": ""
+  },
+  {
+    "question": "What ongoing challenges remain for women in aviation?",
+    "contexts": ["Pay disparities, unconscious bias, and slow policy adaptation still hinder full equality."],
+    "ground_truth": "Pay disparities, unconscious bias, and slow policy adaptation still hinder full equality.",
+    "answer": ""
+  },
+  {
+    "question": "How does volunteering help aviation students gain experience?",
+    "contexts": ["It allows graduates to apply skills, build industry contacts, and strengthen resumes while awaiting job placement."],
+    "ground_truth": "It allows graduates to apply skills, build industry contacts, and strengthen resumes while awaiting job placement.",
+    "answer": ""
+  },
+  {
+    "question": "What role do mentors play in aviation career development?",
+    "contexts": ["Mentors provide guidance, share industry insights, and connect mentees with job opportunities."],
+    "ground_truth": "Mentors provide guidance, share industry insights, and connect mentees with job opportunities.",
+    "answer": ""
+  },
+  {
+    "question": "Why is post-graduation engagement critical for students?",
+    "contexts": ["Continued mentorship keeps graduates involved and motivated, fostering lifelong professional growth."],
+    "ground_truth": "Continued mentorship keeps graduates involved and motivated, fostering lifelong professional growth.",
+    "answer": ""
+  },
+  {
+    "question": "How do volunteer programs benefit airports?",
+    "contexts": ["Volunteers support public operations while developing familiarity with aviation environments."],
+    "ground_truth": "Volunteers support public operations while developing familiarity with aviation environments.",
+    "answer": ""
+  },
+  {
+    "question": "What mentorship structures exist within aviation programs?",
+    "contexts": ["Formal mentor-mentee pairings, alumni networks, and peer groups create continuous learning environments."],
+    "ground_truth": "Formal mentor-mentee pairings, alumni networks, and peer groups create continuous learning environments.",
+    "answer": ""
+  },
+  {
+    "question": "How are mentors selected in aviation programs?",
+    "contexts": ["They’re chosen for expertise, willingness to coach, and ability to guide young professionals."],
+    "ground_truth": "They’re chosen for expertise, willingness to coach, and ability to guide young professionals.",
+    "answer": ""
+  },
+  {
+    "question": "Why do alumni return as mentors?",
+    "contexts": ["They wish to give back, sharing experiences to help new entrants overcome early career challenges."],
+    "ground_truth": "They wish to give back, sharing experiences to help new entrants overcome early career challenges.",
+    "answer": ""
+  },
+  {
+    "question": "What measurable impact does mentorship have?",
+    "contexts": ["Improved employment rates and stronger professional networks are consistent outcomes."],
+    "ground_truth": "Improved employment rates and stronger professional networks are consistent outcomes.",
+    "answer": ""
+  },
+  {
+    "question": "How is mentorship integrated into training programs?",
+    "contexts": ["Each cohort pairs students with experienced aviation staff for ongoing guidance."],
+    "ground_truth": "Each cohort pairs students with experienced aviation staff for ongoing guidance.",
+    "answer": ""
+  },
+  {
+    "question": "What motivates volunteers in aviation programs?",
+    "contexts": ["Passion for the industry and desire to contribute to community growth drive participation."],
+    "ground_truth": "Passion for the industry and desire to contribute to community growth drive participation.",
+    "answer": ""
+  },
+  {
+    "question": "How are aviation concepts taught in schools?",
+    "contexts": ["Through interactive modules linking science topics like weather and flight mechanics to aviation principles."],
+    "ground_truth": "Through interactive modules linking science topics like weather and flight mechanics to aviation principles.",
+    "answer": ""
+  },
+  {
+    "question": "What makes aviation outreach programs effective?",
+    "contexts": ["They combine hands-on experiences, storytelling, and role models to spark long-term interest in aviation careers."],
+    "ground_truth": "They combine hands-on experiences, storytelling, and role models to spark long-term interest in aviation careers.",
+    "answer": ""
+  },
+  {
+    "question": "How do schools collaborate with aviation centers?",
+    "contexts": ["Partnerships involve field trips, educational kits, and co-developed curriculum plans."],
+    "ground_truth": "Partnerships involve field trips, educational kits, and co-developed curriculum plans.",
+    "answer": ""
+  },
+  {
+    "question": "What role do teachers play in aviation outreach?",
+    "contexts": ["Teachers facilitate classroom integration and help students connect academic learning with real careers."],
+    "ground_truth": "Teachers facilitate classroom integration and help students connect academic learning with real careers.",
+    "answer": ""
+  },
+  {
+    "question": "Why target young learners for aviation awareness?",
+    "contexts": ["Early exposure helps shape aspirations and diversify future workforce pipelines."],
+    "ground_truth": "Early exposure helps shape aspirations and diversify future workforce pipelines.",
+    "answer": ""
+  },
+  {
+    "question": "What subjects link naturally with aviation topics?",
+    "contexts": ["Science, technology, engineering, and geography are easily tied to aviation lessons."],
+    "ground_truth": "Science, technology, engineering, and geography are easily tied to aviation lessons.",
+    "answer": ""
+  },
+  {
+    "question": "How do aviation organizations reach rural schools?",
+    "contexts": ["By sending mobile learning units and offering online workshops to broaden access."],
+    "ground_truth": "By sending mobile learning units and offering online workshops to broaden access.",
+    "answer": ""
+  },
+  {
+    "question": "Why is curriculum alignment important in outreach?",
+    "contexts": ["It ensures aviation education fits national learning goals while remaining engaging."],
+    "ground_truth": "It ensures aviation education fits national learning goals while remaining engaging.",
+    "answer": ""
+  },
+  {
+    "question": "How do students respond to aviation-themed lessons?",
+    "contexts": ["Most express increased curiosity and enthusiasm toward STEM-related subjects."],
+    "ground_truth": "Most express increased curiosity and enthusiasm toward STEM-related subjects.",
+    "answer": ""
+  },
+  {
+    "question": "What challenges face aviation outreach programs?",
+    "contexts": ["Limited funding and teacher training often restrict program scalability."],
+    "ground_truth": "Limited funding and teacher training often restrict program scalability.",
+    "answer": ""
+  }
+]
